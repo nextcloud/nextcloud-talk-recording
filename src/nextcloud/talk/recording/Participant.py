@@ -282,6 +282,10 @@ class SeleniumHelper:
         # Allow to play media without user interaction.
         options.set_preference('media.autoplay.default', 0)
 
+        # Xvfb has no window manager to handle native fullscreen requests.
+        # Let Firefox hide its toolbars within the already display-sized window.
+        options.set_preference('full-screen-api.ignore-widgets', True)
+
         # In Firefox >= 153, skip requesting permissions to access the local
         # network for the given source and target domains.
         options.set_preference('network.lna.skip-domains', localNetworkAccessSkipDomains)
