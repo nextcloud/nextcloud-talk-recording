@@ -65,6 +65,7 @@ DEBUG:urllib3.connectionpool:https://my.nc.com:8443 "POST /ocs/v2.php/apps/spree
 INFO:nextcloud.talk.recording.BackendNotifier:Upload recording /tmp/httpsmynccom/1t13h8x/Recording 2004-09-22 16-16-42.webm to https://my.nc.com:8443/ in 1t13h8x as admin
 [...]
 DEBUG:urllib3.connectionpool:https://my.nc.com:8443 "POST /ocs/v2.php/apps/spreed/api/v1/recording/1t13h8x/request-upload HTTP/11" 400 103
+ERROR:nextcloud.talk.recording.BackendNotifier:Error response: {"ocs":{"meta":{"status":"failure","statuscode":400,"message":""},"data":{"error":"sharing_disabled"}}}
 ERROR:nextcloud.talk.recording.BackendNotifier:Failed to send message to backend, giving up!
 Traceback (most recent call last):
   File "/usr/lib/python3/dist-packages/nextcloud/talk/recording/BackendNotifier.py", line 69, in doRequest
